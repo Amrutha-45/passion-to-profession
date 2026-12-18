@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 68" role="img" aria-label="P2P — Passion to Profession: Dream, Discover, Achieve">
+  <defs>
+    <linearGradient id="p2pBrandGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9333EA" />
+      <stop offset="50%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+    <linearGradient id="p2pBrandLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+    <linearGradient id="p2pAura" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F0EAFE" />
+      <stop offset="100%" stop-color="#DBEAFE" />
+    </linearGradient>
+  </defs>
+
+  <!-- Abstract symbol: ascending wings/path of transformation + compass/dream star -->
+  <g transform="translate(2, 4)">
+    <!-- Soft ambient halo behind emblem (not a square) -->
+    <circle cx="30" cy="31" r="27" fill="url(#p2pAura)" />
+    <!-- Sweeping upward pathway curve (passion -> profession bridge) -->
+    <path
+      d="M11 45 C14 29, 25 18, 43 13"
+      fill="none"
+      stroke="url(#p2pBrandGrad)"
+      stroke-width="4.6"
+      stroke-linecap="round"
+    />
+    <!-- Secondary inner growth arc -->
+    <path
+      d="M18 47 C22 35, 31 26, 46 23"
+      fill="none"
+      stroke="url(#p2pBrandLight)"
+      stroke-width="3.4"
+      stroke-linecap="round"
+    />
+    <!-- Rising passion flame / transformation node -->
+    <path
+      d="M12 29 C12 20, 20 14, 29 14 C23 20, 21 26, 22 31 C17 31, 13 30, 12 29 Z"
+      fill="url(#p2pBrandGrad)"
+      fill-opacity="0.88"
+    />
+    <!-- Career achievement beacon star at summit -->
+    <path
+      d="M46 5 L48.3 10.7 L54 13 L48.3 15.3 L46 21 L43.7 15.3 L38 13 L43.7 10.7 Z"
+      fill="url(#p2pBrandGrad)"
+    />
+  </g>
+
+  <!-- Prominent P2P + Brand Name + Tagline -->
+  <text x="68" y="25" font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif" font-weight="800" font-size="22" letter-spacing="-0.03em" fill="#0F172A">
+    P<tspan fill="url(#p2pBrandGrad)">2</tspan>P
+  </text>
+  <text x="116" y="24" font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif" font-weight="700" font-size="14.5" letter-spacing="-0.015em" fill="#0F172A">
+    Passion to Profession
+  </text>
+  <line x1="68" y1="33" x2="296" y2="33" stroke="#E2E8F0" stroke-width="1" />
+  <text x="68" y="49" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="10.5" letter-spacing="0.08em" fill="url(#p2pBrandGrad)">
+    DREAM • DISCOVER • ACHIEVE
+  </text>
+</svg>

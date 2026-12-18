@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" role="img" aria-label="Writing stories and blogs">
+  <rect width="240" height="150" rx="14" fill="#fefce8"/>
+  <!-- Notebook page -->
+  <rect x="64" y="22" width="102" height="110" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+  <rect x="78" y="38" width="54" height="8" rx="3" fill="#e66f00"/>
+  <rect x="78" y="56" width="74" height="5" rx="2.5" fill="#94a3b8"/>
+  <rect x="78" y="70" width="70" height="5" rx="2.5" fill="#94a3b8"/>
+  <rect x="78" y="84" width="60" height="5" rx="2.5" fill="#94a3b8"/>
+  <rect x="78" y="98" width="72" height="5" rx="2.5" fill="#94a3b8"/>
+  <!-- Pen -->
+  <path d="M142 106 L194 42 L204 50 L152 114 Z" fill="#1747a6"/>
+  <polygon points="142,106 152,114 136,120" fill="#fbbf24"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" role="img" aria-label="Tech support">
+  <rect width="240" height="150" rx="14" fill="#e0f2fe"/>
+  <!-- Desktop monitor -->
+  <rect x="46" y="24" width="128" height="84" rx="10" fill="#1e293b"/>
+  <rect x="54" y="32" width="112" height="68" rx="5" fill="#ffffff"/>
+  <rect x="98" y="108" width="24" height="14" fill="#64748b"/>
+  <rect x="78" y="120" width="64" height="7" rx="3.5" fill="#334155"/>
+  <!-- Checkmark & WiFi -->
+  <circle cx="110" cy="66" r="18" fill="#16a34a"/>
+  <path d="M101 66 L107 72 L120 58" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Headset specialist badge -->
+  <circle cx="184" cy="88" r="24" fill="#1747a6"/>
+  <circle cx="184" cy="86" r="10" fill="#fbbf24"/>
+  <path d="M170 86 A14 14 0 0 1 198 86" fill="none" stroke="#ffffff" stroke-width="3.5"/>
+</svg>

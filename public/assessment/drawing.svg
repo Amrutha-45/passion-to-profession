@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" role="img" aria-label="Drawing and painting">
+  <rect width="240" height="150" rx="14" fill="#fff0f6"/>
+  <!-- Easel legs -->
+  <line x1="120" y1="20" x2="80" y2="136" stroke="#92400e" stroke-width="5" stroke-linecap="round"/>
+  <line x1="120" y1="20" x2="160" y2="136" stroke="#92400e" stroke-width="5" stroke-linecap="round"/>
+  <line x1="120" y1="20" x2="120" y2="132" stroke="#78350f" stroke-width="4"/>
+  <!-- Canvas -->
+  <rect x="72" y="28" width="96" height="72" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="3"/>
+  <circle cx="104" cy="54" r="12" fill="#fbbf24"/>
+  <path d="M76 94 L104 66 L126 84 L144 62 L164 94 Z" fill="#0284c7"/>
+  <!-- Palette & brush -->
+  <ellipse cx="188" cy="108" rx="26" ry="18" fill="#fde68a" stroke="#d97706" stroke-width="2"/>
+  <circle cx="176" cy="104" r="4" fill="#ef4444"/>
+  <circle cx="188" cy="98" r="4" fill="#2563eb"/>
+  <circle cx="200" cy="104" r="4" fill="#16a34a"/>
+  <circle cx="192" cy="116" r="4" fill="#db2777"/>
+</svg>

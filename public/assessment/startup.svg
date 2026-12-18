@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" role="img" aria-label="Starting a business">
+  <rect width="240" height="150" rx="14" fill="#fff4e6"/>
+  <!-- Growth chart bars -->
+  <rect x="44" y="96" width="24" height="32" rx="4" fill="#93c5fd"/>
+  <rect x="78" y="76" width="24" height="52" rx="4" fill="#3b82f6"/>
+  <rect x="112" y="54" width="24" height="74" rx="4" fill="#1747a6"/>
+  <!-- Rocket launching -->
+  <path d="M174 24 C190 40 192 68 174 88 C156 68 158 40 174 24 Z" fill="#e66f00"/>
+  <circle cx="174" cy="54" r="7" fill="#ffffff"/>
+  <path d="M160 76 L148 88 L162 86 Z M188 76 L200 88 L186 86 Z" fill="#1747a6"/>
+  <path d="M170 90 L174 108 L178 90 Z" fill="#fbbf24"/>
+</svg>

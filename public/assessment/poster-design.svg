@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" role="img" aria-label="Designing posters">
+  <rect width="240" height="150" rx="14" fill="#e0f2fe"/>
+  <!-- Poster frame -->
+  <rect x="54" y="18" width="90" height="114" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+  <rect x="64" y="28" width="70" height="44" rx="6" fill="#0284c7"/>
+  <circle cx="99" cy="50" r="14" fill="#ff8a1f"/>
+  <rect x="64" y="82" width="54" height="8" rx="3" fill="#1e293b"/>
+  <rect x="64" y="96" width="68" height="6" rx="3" fill="#94a3b8"/>
+  <rect x="64" y="108" width="46" height="6" rx="3" fill="#94a3b8"/>
+  <!-- Color swatch fan -->
+  <rect x="156" y="40" width="26" height="76" rx="6" fill="#e66f00"/>
+  <rect x="166" y="48" width="26" height="72" rx="6" fill="#1747a6" transform="rotate(14 179 84)"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" role="img" aria-label="Public speaking on stage">
+  <rect width="240" height="150" rx="14" fill="#eef4ff"/>
+  <rect y="114" width="240" height="36" fill="#cbd5e1"/>
+  <!-- Speaker -->
+  <circle cx="120" cy="40" r="13" fill="#f59e0b"/>
+  <path d="M100 58 Q120 52 140 58 L144 88 H96 Z" fill="#1747a6"/>
+  <path d="M100 62 L82 48" stroke="#f59e0b" stroke-width="6" stroke-linecap="round"/>
+  <!-- Podium -->
+  <rect x="90" y="84" width="60" height="46" rx="4" fill="#e66f00"/>
+  <rect x="84" y="80" width="72" height="8" rx="3" fill="#b45309"/>
+  <!-- Speech waves -->
+  <path d="M150 38 Q162 44 150 50 M160 32 Q176 44 160 56" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+</svg>

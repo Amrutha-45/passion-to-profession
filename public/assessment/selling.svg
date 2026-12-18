@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" role="img" aria-label="Selling products at a shop">
+  <rect width="240" height="150" rx="14" fill="#fff3e6"/>
+  <!-- Shop awning -->
+  <path d="M40 36 H200 L208 58 H32 Z" fill="#e66f00"/>
+  <rect x="52" y="36" width="24" height="22" fill="#ffffff" fill-opacity="0.3"/>
+  <rect x="108" y="36" width="24" height="22" fill="#ffffff" fill-opacity="0.3"/>
+  <rect x="164" y="36" width="24" height="22" fill="#ffffff" fill-opacity="0.3"/>
+  <!-- Counter -->
+  <rect x="44" y="92" width="152" height="44" rx="6" fill="#1747a6"/>
+  <!-- Seller -->
+  <circle cx="96" cy="70" r="11" fill="#fbbf24"/>
+  <path d="M80 82 Q96 78 112 82 L114 92 H78 Z" fill="#38bdf8"/>
+  <!-- Shopping bag -->
+  <rect x="136" y="68" width="30" height="28" rx="4" fill="#ff8a1f"/>
+  <path d="M143 68 C143 58 159 58 159 68" fill="none" stroke="#1e293b" stroke-width="3"/>
+</svg>

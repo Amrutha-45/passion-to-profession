@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" role="img" aria-label="Coding on a laptop">
+  <rect width="240" height="150" rx="14" fill="#eaf1ff"/>
+  <rect x="44" y="24" width="152" height="92" rx="10" fill="#1e293b"/>
+  <rect x="52" y="32" width="136" height="74" rx="5" fill="#0f172a"/>
+  <!-- Code lines -->
+  <rect x="64" y="44" width="44" height="6" rx="3" fill="#38bdf8"/>
+  <rect x="114" y="44" width="32" height="6" rx="3" fill="#ff8a1f"/>
+  <rect x="74" y="58" width="64" height="6" rx="3" fill="#4ade80"/>
+  <rect x="74" y="72" width="52" height="6" rx="3" fill="#a78bfa"/>
+  <rect x="64" y="86" width="36" height="6" rx="3" fill="#38bdf8"/>
+  <!-- Angle brackets badge -->
+  <text x="156" y="84" font-family="monospace" font-weight="800" font-size="22" fill="#ff8a1f">&lt;/&gt;</text>
+  <!-- Laptop base -->
+  <path d="M28 118 H212 L202 128 H38 Z" fill="#64748b"/>
+</svg>

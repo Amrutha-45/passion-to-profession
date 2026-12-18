@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" role="img" aria-label="Tutoring friends">
+  <rect width="240" height="150" rx="14" fill="#eef4ff"/>
+  <!-- Desk -->
+  <rect x="34" y="102" width="172" height="30" rx="6" fill="#bfdbfe"/>
+  <!-- Person 1 -->
+  <circle cx="84" cy="54" r="13" fill="#f59e0b"/>
+  <path d="M66 72 Q84 66 102 72 L106 102 H62 Z" fill="#1747a6"/>
+  <!-- Person 2 -->
+  <circle cx="156" cy="56" r="12" fill="#fb923c"/>
+  <path d="M138 74 Q156 68 174 74 L178 102 H134 Z" fill="#e66f00"/>
+  <!-- Shared book/laptop -->
+  <rect x="102" y="88" width="38" height="16" rx="3" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+</svg>

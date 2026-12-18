@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" role="img" aria-label="Building websites">
+  <rect width="240" height="150" rx="14" fill="#eaf1ff"/>
+  <!-- Browser Window -->
+  <rect x="38" y="22" width="164" height="106" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+  <rect x="38" y="22" width="164" height="22" rx="8" fill="#1747a6"/>
+  <circle cx="52" cy="33" r="3.5" fill="#fbbf24"/>
+  <circle cx="64" cy="33" r="3.5" fill="#4ade80"/>
+  <circle cx="76" cy="33" r="3.5" fill="#f87171"/>
+  <!-- Page blocks -->
+  <rect x="52" y="54" width="136" height="24" rx="5" fill="#e0f2fe"/>
+  <rect x="52" y="86" width="62" height="30" rx="5" fill="#fff3e6" stroke="#ff8a1f" stroke-width="2"/>
+  <rect x="124" y="86" width="64" height="30" rx="5" fill="#eef4ff" stroke="#2563eb" stroke-width="2"/>
+  <!-- Cursor arrow -->
+  <polygon points="154,96 154,122 162,115 170,124 174,120 166,111 176,108" fill="#1e293b"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" role="img" aria-label="Managing teams">
+  <rect width="240" height="150" rx="14" fill="#eef4ff"/>
+  <!-- Table -->
+  <ellipse cx="120" cy="108" rx="76" ry="22" fill="#cbd5e1"/>
+  <!-- Team member left -->
+  <circle cx="64" cy="58" r="12" fill="#f59e0b"/>
+  <path d="M48 74 Q64 68 80 74 L82 104 H46 Z" fill="#1747a6"/>
+  <!-- Team member center -->
+  <circle cx="120" cy="48" r="13" fill="#fb923c"/>
+  <path d="M102 66 Q120 60 138 66 L142 98 H98 Z" fill="#e66f00"/>
+  <!-- Team member right -->
+  <circle cx="176" cy="58" r="12" fill="#f59e0b"/>
+  <path d="M160 74 Q176 68 192 74 L194 104 H158 Z" fill="#0284c7"/>
+</svg>

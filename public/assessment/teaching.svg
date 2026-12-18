@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" role="img" aria-label="Teaching students">
+  <rect width="240" height="150" rx="14" fill="#eef4ff"/>
+  <!-- Chalkboard -->
+  <rect x="46" y="18" width="158" height="86" rx="8" fill="#166534" stroke="#b45309" stroke-width="5"/>
+  <text x="86" y="54" font-family="Poppins, Arial" font-weight="700" font-size="20" fill="#ffffff">A B C</text>
+  <text x="86" y="80" font-family="Poppins, Arial" font-weight="700" font-size="16" fill="#fde047">2 + 2 = 4</text>
+  <!-- Teacher -->
+  <circle cx="56" cy="72" r="12" fill="#f59e0b"/>
+  <path d="M40 88 Q56 82 72 88 L76 134 H36 Z" fill="#1747a6"/>
+  <line x1="72" y1="92" x2="108" y2="66" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"/>
+</svg>

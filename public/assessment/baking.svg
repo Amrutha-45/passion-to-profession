@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" role="img" aria-label="Baking tasty recipes">
+  <rect width="240" height="150" rx="14" fill="#fff5f5"/>
+  <rect y="114" width="240" height="36" fill="#fde68a"/>
+  <!-- Cake plate -->
+  <rect x="76" y="108" width="88" height="10" rx="5" fill="#e2e8f0"/>
+  <!-- Cake layers -->
+  <rect x="86" y="76" width="68" height="32" rx="6" fill="#f472b6"/>
+  <rect x="96" y="52" width="48" height="24" rx="5" fill="#fb7185"/>
+  <!-- Icing drips -->
+  <path d="M86 76 H154 V84 Q146 92 138 84 Q130 92 122 84 Q114 92 106 84 Q96 92 86 84 Z" fill="#ffffff"/>
+  <!-- Strawberry / cherry on top -->
+  <circle cx="120" cy="44" r="8" fill="#ef4444"/>
+  <path d="M120 36 L124 28" stroke="#16a34a" stroke-width="3" stroke-linecap="round"/>
+</svg>

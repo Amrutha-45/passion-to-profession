@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" role="img" aria-label="Making music on keyboard">
+  <rect width="240" height="150" rx="14" fill="#f5edff"/>
+  <!-- Keyboard piano -->
+  <rect x="34" y="56" width="172" height="72" rx="10" fill="#1e293b"/>
+  <rect x="44" y="72" width="19" height="48" rx="3" fill="#ffffff"/>
+  <rect x="66" y="72" width="19" height="48" rx="3" fill="#ffffff"/>
+  <rect x="88" y="72" width="19" height="48" rx="3" fill="#ffffff"/>
+  <rect x="110" y="72" width="19" height="48" rx="3" fill="#ffffff"/>
+  <rect x="132" y="72" width="19" height="48" rx="3" fill="#ffffff"/>
+  <rect x="154" y="72" width="19" height="48" rx="3" fill="#ffffff"/>
+  <rect x="176" y="72" width="19" height="48" rx="3" fill="#ffffff"/>
+  <!-- Black keys -->
+  <rect x="59" y="72" width="11" height="28" rx="2" fill="#0f172a"/>
+  <rect x="81" y="72" width="11" height="28" rx="2" fill="#0f172a"/>
+  <rect x="125" y="72" width="11" height="28" rx="2" fill="#0f172a"/>
+  <rect x="147" y="72" width="11" height="28" rx="2" fill="#0f172a"/>
+  <rect x="169" y="72" width="11" height="28" rx="2" fill="#0f172a"/>
+  <!-- Headphones -->
+  <path d="M96 42 A24 24 0 0 1 144 42" fill="none" stroke="#9333ea" stroke-width="5"/>
+  <rect x="90" y="36" width="10" height="16" rx="4" fill="#ff8a1f"/>
+  <rect x="140" y="36" width="10" height="16" rx="4" fill="#ff8a1f"/>
+</svg>

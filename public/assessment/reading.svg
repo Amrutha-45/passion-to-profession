@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" role="img" aria-label="Reading a book">
+  <rect width="240" height="150" rx="14" fill="#eef4ff"/>
+  <rect y="114" width="240" height="36" fill="#dbeafe"/>
+  <!-- Reader -->
+  <circle cx="120" cy="44" r="14" fill="#f59e0b"/>
+  <path d="M106 38 Q120 22 134 38" fill="#1e293b"/>
+  <path d="M96 62 Q120 56 144 62 L148 106 H92 Z" fill="#1747a6"/>
+  <!-- Open Book -->
+  <path d="M74 84 L120 92 L120 124 L74 116 Z" fill="#ffffff" stroke="#1e40af" stroke-width="2.5"/>
+  <path d="M166 84 L120 92 L120 124 L166 116 Z" fill="#fff7ed" stroke="#e66f00" stroke-width="2.5"/>
+  <line x1="84" y1="96" x2="110" y2="100" stroke="#94a3b8" stroke-width="2.5"/>
+  <line x1="84" y1="106" x2="110" y2="110" stroke="#94a3b8" stroke-width="2.5"/>
+  <line x1="130" y1="100" x2="156" y2="96" stroke="#fb923c" stroke-width="2.5"/>
+  <line x1="130" y1="110" x2="156" y2="106" stroke="#fb923c" stroke-width="2.5"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Singing into a studio microphone">
+  <defs>
+    <linearGradient id="gSingBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="gMic" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#94A3B8"/>
+      <stop offset="50%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#64748B"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#gSingBg)"/>
+  <circle cx="160" cy="88" r="64" fill="#2563EB" fill-opacity="0.14"/>
+  <!-- Pop filter -->
+  <circle cx="118" cy="86" r="24" fill="#0F172A" fill-opacity="0.7" stroke="#475569" stroke-width="3"/>
+  <path d="M118 110 V142 L152 142" fill="none" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+  <!-- Condenser mic -->
+  <rect x="148" y="42" width="28" height="46" rx="14" fill="url(#gMic)"/>
+  <line x1="148" y1="64" x2="176" y2="64" stroke="#334155" stroke-width="2"/>
+  <rect x="151" y="88" width="22" height="32" rx="4" fill="#334155"/>
+  <rect x="159" y="120" width="6" height="80" fill="#475569"/>
+  <!-- Subtle audio wave -->
+  <path d="M214 88 H222 V76 H226 V100 H230 V66 H234 V110 H238 V82 H242 V94 H246 V88 H254" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" role="img" aria-label="Planning events">
+  <rect width="240" height="150" rx="14" fill="#fff4e6"/>
+  <!-- Calendar -->
+  <rect x="54" y="30" width="94" height="92" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+  <rect x="54" y="30" width="94" height="24" rx="8" fill="#1747a6"/>
+  <circle cx="76" cy="70" r="6" fill="#e2e8f0"/>
+  <circle cx="100" cy="70" r="6" fill="#e2e8f0"/>
+  <circle cx="124" cy="70" r="6" fill="#ff8a1f"/>
+  <circle cx="76" cy="94" r="6" fill="#e2e8f0"/>
+  <circle cx="100" cy="94" r="6" fill="#16a34a"/>
+  <circle cx="124" cy="94" r="6" fill="#e2e8f0"/>
+  <!-- Balloons -->
+  <ellipse cx="176" cy="54" rx="16" ry="20" fill="#e66f00"/>
+  <ellipse cx="196" cy="72" rx="14" ry="18" fill="#2563eb"/>
+  <path d="M176 74 Q170 98 178 122 M196 90 Q192 108 184 122" fill="none" stroke="#64748b" stroke-width="2"/>
+</svg>

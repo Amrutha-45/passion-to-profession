@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" role="img" aria-label="Fitness training">
+  <rect width="240" height="150" rx="14" fill="#e8fbf0"/>
+  <rect y="114" width="240" height="36" fill="#bbf7d0"/>
+  <!-- Person lifting weights -->
+  <circle cx="120" cy="46" r="13" fill="#f59e0b"/>
+  <path d="M104 62 Q120 58 136 62 L138 98 H102 Z" fill="#16a34a"/>
+  <path d="M108 96 L102 126 M132 96 L138 126" stroke="#1e293b" stroke-width="7" stroke-linecap="round"/>
+  <!-- Arms holding barbell -->
+  <path d="M104 66 L76 48 M136 66 L164 48" stroke="#f59e0b" stroke-width="6" stroke-linecap="round"/>
+  <line x1="54" y1="46" x2="186" y2="46" stroke="#334155" stroke-width="5" stroke-linecap="round"/>
+  <rect x="52" y="32" width="12" height="28" rx="4" fill="#1747a6"/>
+  <rect x="176" y="32" width="12" height="28" rx="4" fill="#1747a6"/>
+</svg>
